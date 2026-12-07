@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Взломай код · Break the Code",
   "short_name": "Взломай код",
-  "description": "Офлайн-компаньон для настольной игры «Взломай код» (Break the Code) за одним экраном.",
+  "description": "Компаньон для настольной игры «Взломай код» (Break the Code).",
   "theme_color": "#181f22",
   "background_color": "#181f22",
   "display": "standalone",
