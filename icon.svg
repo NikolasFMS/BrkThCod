@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#181f22"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#232c30" stroke="#3da834" stroke-width="16"/>
+  <!-- Top miniature tiles -->
+  <rect x="92" y="96" width="84" height="98" rx="16" fill="#f7f7f5" stroke="#3da834" stroke-width="8"/>
+  <text x="134" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="60" fill="#181f22">3</text>
+  <rect x="214" y="96" width="84" height="98" rx="16" fill="#3da834" stroke="#76d66c" stroke-width="8"/>
+  <text x="256" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="60" fill="#ffffff">5</text>
+  <rect x="336" y="96" width="84" height="98" rx="16" fill="#111618" stroke="#3da834" stroke-width="8"/>
+  <text x="378" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="60" fill="#f7f7f5">7</text>
+  <!-- Big center badge / question mark & lock motif -->
+  <rect x="92" y="232" width="328" height="176" rx="26" fill="#141a1d" stroke="#354248" stroke-width="6"/>
+  <text x="256" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="112" fill="#52c947">?</text>
+</svg>

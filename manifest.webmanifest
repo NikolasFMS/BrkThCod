@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Взломай код · Break the Code",
+  "short_name": "Взломай код",
+  "description": "Офлайн-компаньон для настольной игры «Взломай код» (Break the Code) за одним экраном.",
+  "theme_color": "#181f22",
+  "background_color": "#181f22",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
